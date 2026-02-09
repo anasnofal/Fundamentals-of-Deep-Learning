@@ -2,6 +2,7 @@
 
 This repository contains my notes, assignments, and projects from the **Fundamentals of Deep Learning** course offered by NVIDIA. This course provides a comprehensive introduction to the core concepts and practices in deep learning, aiming to equip participants with the foundational skills needed to develop and apply deep learning models effectively.
 
+download the data https://drive.google.com/file/d/1B4jZepjqab5WX2h5Vx3apC_K3shS9eON/view?usp=sharing
 ## Course Overview
 
 The **Fundamentals of Deep Learning** course covers:
