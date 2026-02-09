@@ -1,0 +1,4 @@
+data/
+lectures
+__pycache__
+.venv/
